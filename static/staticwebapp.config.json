@@ -1,0 +1,14 @@
+{
+  "routes": [
+    {
+      "route": "/anja",
+      "redirect": "https://www.krebshilfe.de/spenden-aktiv-werden/aktiv-werden/online-spendenaktion-starten/spendenaktion/in-liebevoller-erinnerung-an-anja-wodtke/",
+      "statusCode": 301
+    },
+    {
+      "route": "/anja/",
+      "redirect": "https://www.krebshilfe.de/spenden-aktiv-werden/aktiv-werden/online-spendenaktion-starten/spendenaktion/in-liebevoller-erinnerung-an-anja-wodtke/",
+      "statusCode": 301
+    }
+  ]
+}
